@@ -1,0 +1,207 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8f8f8;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#08122c;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+color:white;
+}
+
+.logo span{
+color:#ff4da6;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:30px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-size:18px;
+}
+
+nav ul li a:hover{
+color:#ff4da6;
+}
+
+#home{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:80px 10%;
+background:linear-gradient(
+135deg,
+#f7f7ff,
+#ffe5f2
+);
+}
+
+.home-left{
+width:50%;
+}
+
+.home-left h1{
+font-size:70px;
+margin:15px 0;
+}
+
+.home-left h1 span{
+color:#ff4da6;
+}
+
+.home-left h3{
+letter-spacing:5px;
+color:#6c63ff;
+margin-bottom:20px;
+}
+
+.home-left p{
+font-size:20px;
+line-height:1.7;
+}
+
+.buttons{
+margin-top:30px;
+}
+
+.btn1{
+padding:12px 30px;
+background:#ff4da6;
+color:white;
+text-decoration:none;
+border-radius:8px;
+margin-right:10px;
+}
+
+.btn2{
+padding:12px 30px;
+border:2px solid #6c63ff;
+text-decoration:none;
+border-radius:8px;
+color:#6c63ff;
+}
+
+.socials{
+margin-top:30px;
+}
+
+.socials a{
+margin-right:15px;
+font-size:24px;
+color:#08122c;
+}
+
+.home-right img{
+width:350px;
+height:350px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid #ff4da6;
+}
+
+section{
+padding:80px 10%;
+}
+
+section h2{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+}
+
+.about-container{
+display:flex;
+justify-content:space-between;
+gap:50px;
+}
+
+.skills-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:25px;
+}
+
+.skill-card{
+background:white;
+padding:40px;
+text-align:center;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+font-size:22px;
+font-weight:bold;
+}
+
+.project-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.project-card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+text-align:center;
+}
+
+#contact{
+text-align:center;
+}
+
+footer{
+background:#08122c;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+@media(max-width:768px){
+
+#home{
+flex-direction:column;
+text-align:center;
+}
+
+.home-left{
+width:100%;
+}
+
+.home-right{
+margin-top:30px;
+}
+
+.home-left h1{
+font-size:50px;
+}
+
+.about-container{
+flex-direction:column;
+}
+}
